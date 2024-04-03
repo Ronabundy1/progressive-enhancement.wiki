@@ -39,7 +39,6 @@ Hier zijn mijn schetsen van hoe ik dacht dat het eruit zou zien:
 
 ![5ea4b871-20d0-4db4-96e6-d94284f1f5b8](https://github.com/Ronabundy1/progressive-enhancement/assets/118179932/886e9269-02b5-4a6f-85db-9fed5cef5bd7)
 
-
 ---
 
 
