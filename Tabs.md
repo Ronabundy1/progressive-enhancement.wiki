@@ -27,7 +27,7 @@ css tabs: https://github.com/Ronabundy1/progressive-enhancement/blob/c30ecb5ff3c
 
 ## 3. Wat ik heb getest
 
-Ik heb het tabbladcomponent getest in de browsers Chrome en microsoft edge en safari op mijn telefoon. gelukkig werkte alles zoals verwacht.
+Ik heb het tabbladcomponent getest in de browsers Chrome en safari op mijn telefoon. ik heb ook op mijn desktop internet Explorer getest. gelukkig werkte alles zoals verwacht.
 
 https://ronabundy1.github.io/progressive-enhancement/tabs.html
 
