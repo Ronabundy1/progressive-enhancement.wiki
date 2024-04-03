@@ -1,7 +1,3 @@
-# Tabs
-
----
-
 ## 1. Wat ik heb gedaan
 
 Een groot deel van de HTML was al meegegven van school,. Mijn werk omvatte hoofdzakelijk:
