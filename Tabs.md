@@ -9,7 +9,7 @@ https://github.com/Ronabundy1/progressive-enhancement/blob/c30ecb5ff3c96ab01521c
 
 ---
 
-## 2. Hoe het eruit ziet
+## 2. Hoe het eruit ziet (css)
 
 Om te beginnen heb ik gekeken naar hoe zowel de tabbladen zelf als de navigatiebalk eruitzien en werken. Ik heb de bovenrand van beide verwijderd om ze er strakker uit te laten zien.
 
