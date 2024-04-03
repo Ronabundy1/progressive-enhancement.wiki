@@ -1,9 +1,9 @@
 ## 1. Wat ik heb gedaan
 
-Een groot deel van de HTML was al meegegven van school,. Mijn werk omvatte hoofdzakelijk:
+Een groot deel van de HTML was al meegegven van school,. wat ik heb gedaan
 
 - Toevoegen van sectie voor elke inhoud.
-- Toekennen van unieke ID's aan elke sectie voor linkverwijzing.
+- Toekennen van unieke ID's aan elke sectie voor de linkverwijzing.
 
 https://github.com/Ronabundy1/progressive-enhancement/blob/c30ecb5ff3c96ab01521c60273d9b371fc84fd41/tabs.html#L97C9-L110C19
 
