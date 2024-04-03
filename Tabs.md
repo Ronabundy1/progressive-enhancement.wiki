@@ -15,7 +15,7 @@ Om te beginnen heb ik gekeken naar hoe zowel de tabbladen zelf als de navigatieb
 
 Daarna ben ik begonnen met het ontwerpen van de inhoud van de tabbladen. Ik heb ervoor gezorgd dat de inhoud van elke tab verborgen is wanneer de pagina wordt geladen, omdat je niet alle informatie tegelijk wilt tonen net zoals het voorbeeld van school. Ook heb ik ze een duidelijke rand en wat ruimte aan de binnenkant gegeven, zodat de inhoud er netjes uitziet en niet te dicht op de randen staat.
 
-Vervolgens heb ik de navigatie van de tabbladen gestyled. Ik heb ervoor gekozen om de standaard opsommingstekens te verwijderen en de tabknoppen naast elkaar te plaatsen. Daarnaast heb ik ze een beetje afgerond aan de bovenkant voor een mooiere uitstraling. Als je met je muis over de knoppen gaat, veranderen ze van kleur, wat een leuke toevoeging is 
+Vervolgens heb ik de navigatie van de tabbladen gestyled. Ik heb ervoor gekozen om de tabknoppen naast elkaar te plaatsen. Daarnaast heb ik ze een beetje afgerond aan de bovenkant voor een mooiere uitstraling. Als je met je muis over de knoppen gaat, veranderen ze van kleur, wat ik wel een leuke styling vond
 
 
 css tabs: https://github.com/Ronabundy1/progressive-enhancement/blob/c30ecb5ff3c96ab01521c60273d9b371fc84fd41/tabs.html#L11C1-L75C2
